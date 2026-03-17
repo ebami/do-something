@@ -66,6 +66,21 @@ export default function Home() {
           />
         </div>
       </section>
+
+      {/* Search Senior (ages 18+) */}
+      <section className="w-full max-w-2xl">
+        <h2 className="mb-3 text-xl font-bold text-amber-800">
+          Search Senior (Ages 18+)
+        </h2>
+        <div className="grid gap-4 sm:grid-cols-2">
+          <GameCard
+            href="/games/search-sr/scripture-mastery/sr-081"
+            title="Master the Lesson"
+            description="Identify, connect, and order verses to demonstrate mastery of doctrinal and practical themes."
+            scripture="Matthew 25:31-40; James 2:15-18; Revelation 21:7"
+          />
+        </div>
+      </section>
     </main>
   );
 }

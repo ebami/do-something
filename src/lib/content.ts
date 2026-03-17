@@ -1,5 +1,5 @@
-import { validateVerseBuilderContent, validateRightChoiceMazeContent, validateMissionaryQuestContent, validateFaithDecisionsContent, validateScriptureReasoningContent } from "./schemas";
-import type { VerseBuilderContent, RightChoiceMazeContent, MissionaryQuestContent, FaithDecisionsContent, ScriptureReasoningContent } from "./types";
+import { validateVerseBuilderContent, validateRightChoiceMazeContent, validateMissionaryQuestContent, validateFaithDecisionsContent, validateScriptureReasoningContent, validateScriptureMasteryContent } from "./schemas";
+import type { VerseBuilderContent, RightChoiceMazeContent, MissionaryQuestContent, FaithDecisionsContent, ScriptureReasoningContent, ScriptureMasteryContent } from "./types";
 
 /* ------------------------------------------------------------------ */
 /*  Content loader – resolves a lesson-id to a validated content pack  */
@@ -101,4 +101,22 @@ export async function loadScriptureReasoningContent(
   }
   const raw: unknown = await res.json();
   return validateScriptureReasoningContent(raw);
+}
+
+/**
+ * Load and validate a Scripture Mastery content pack by lesson id.
+ *
+ * Content packs live under `content/search-sr/<lessonId>.json`.
+ */
+export async function loadScriptureMasteryContent(
+  lessonId: string
+): Promise<ScriptureMasteryContent> {
+  const res = await fetch(`/content/search-sr/${lessonId}.json`);
+  if (!res.ok) {
+    throw new Error(
+      `Scripture Mastery content pack not found for lessonId "${lessonId}" (HTTP ${res.status})`
+    );
+  }
+  const raw: unknown = await res.json();
+  return validateScriptureMasteryContent(raw);
 }

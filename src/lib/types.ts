@@ -190,6 +190,33 @@ export type ScriptureReasoningContent = BaseGameContent & {
 };
 
 /* ------------------------------------------------------------------ */
+/*  Scripture Mastery content model                                     */
+/* ------------------------------------------------------------------ */
+
+export type ScriptureMasteryItem = {
+  id: string;
+  label: string;
+  isCorrect?: boolean;
+  matchKey?: string;
+};
+
+export type ScriptureMasteryRound = {
+  id: string;
+  roundType: "verse-clue" | "match" | "order" | "short-answer";
+  category: string;
+  promptText: string;
+  verseRefs?: string[];
+  items?: ScriptureMasteryItem[];
+  expectedAnswer?: string;
+  explanation: string;
+};
+
+export type ScriptureMasteryContent = BaseGameContent & {
+  gameType: "scripture-mastery";
+  rounds: ScriptureMasteryRound[];
+};
+
+/* ------------------------------------------------------------------ */
 /*  LocalStorage models                                                */
 /* ------------------------------------------------------------------ */
 

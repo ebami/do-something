@@ -1,0 +1,159 @@
+{
+  "id": "search-sr-081-scripture-mastery",
+  "ageBand": "18+",
+  "gameType": "scripture-mastery",
+  "route": "/games/search-sr/scripture-mastery/sr-081",
+  "title": "Master the Lesson",
+  "lessonTitle": "Feet / The Church Triumphant",
+  "scripture": [
+    "Matthew 25:31-40",
+    "James 2:15-18",
+    "1 Thessalonians 4:13-18",
+    "Revelation 21:1-7"
+  ],
+  "keyVerse": "He that overcometh shall inherit all things; and I will be his God, and he shall be my son. — Revelation 21:7",
+  "summary": "Study, connect, and apply the lesson Scriptures through verse identification, doctrine matching, proof-chain ordering, and application.",
+  "teacherNotes": [
+    "This lesson connects practical Christian service with the broader doctrinal hope of resurrection and eternal reward.",
+    "Encourage students to reflect on how active witness flows from the hope of Christ's return.",
+    "Use the category mastery report to identify which doctrinal areas need follow-up discussion."
+  ],
+  "rounds": [
+    {
+      "id": "r1",
+      "roundType": "order",
+      "category": "readiness",
+      "promptText": "Order these ideas into a logical proof chain: from foundational hope to active living.",
+      "items": [
+        { "id": "hope", "label": "Hope in Christ" },
+        { "id": "resurrection", "label": "Resurrection promise" },
+        { "id": "readiness", "label": "Readiness for His coming" },
+        { "id": "witness", "label": "Active life and testimony" }
+      ],
+      "verseRefs": ["1 Thessalonians 4:13-18", "Revelation 21:7"],
+      "explanation": "Hope in Christ and the resurrection produce readiness, which should be visible in active witness."
+    },
+    {
+      "id": "r2",
+      "roundType": "verse-clue",
+      "category": "witness",
+      "promptText": "Which verse teaches that faith without works is dead?",
+      "items": [
+        { "id": "vc1", "label": "James 2:17 — Faith, if it hath not works, is dead, being alone.", "isCorrect": true },
+        { "id": "vc2", "label": "Romans 5:1 — Being justified by faith, we have peace with God.", "isCorrect": false },
+        { "id": "vc3", "label": "James 2:15-16 — If a brother or sister be naked... what doth it profit?", "isCorrect": true },
+        { "id": "vc4", "label": "Hebrews 11:1 — Faith is the substance of things hoped for.", "isCorrect": false }
+      ],
+      "verseRefs": ["James 2:15-18"],
+      "explanation": "James 2:17 directly states that faith without works is dead. James 2:15-16 illustrates this with a practical example of failing to meet a brother's need."
+    },
+    {
+      "id": "r3",
+      "roundType": "match",
+      "category": "church",
+      "promptText": "Match each doctrinal concept with the correct Scripture reference.",
+      "items": [
+        { "id": "m1", "label": "Caring for the least of these", "matchKey": "Matthew 25:31-40" },
+        { "id": "m2", "label": "Faith shown by works", "matchKey": "James 2:15-18" },
+        { "id": "m3", "label": "The dead in Christ shall rise", "matchKey": "1 Thessalonians 4:16" },
+        { "id": "m4", "label": "All things made new", "matchKey": "Revelation 21:5" }
+      ],
+      "verseRefs": ["Matthew 25:31-40", "James 2:15-18", "1 Thessalonians 4:16", "Revelation 21:5"],
+      "explanation": "Each doctrinal concept connects to a specific passage. Matching them demonstrates understanding of where these teachings originate in Scripture."
+    },
+    {
+      "id": "r4",
+      "roundType": "short-answer",
+      "category": "witness",
+      "promptText": "In your own words, explain how Matthew 25:31-40 connects service to others with serving Christ.",
+      "expectedAnswer": "service|least of these|Christ|brother|sister|whatsoever|unto me",
+      "verseRefs": ["Matthew 25:31-40"],
+      "explanation": "Jesus teaches that serving 'the least of these' is the same as serving Him directly. Caring for the hungry, the stranger, the sick, and the prisoner demonstrates genuine faith."
+    },
+    {
+      "id": "r5",
+      "roundType": "verse-clue",
+      "category": "resurrection",
+      "promptText": "Select the verse(s) that describe the resurrection of believers.",
+      "items": [
+        { "id": "vc5", "label": "1 Thessalonians 4:16 — The dead in Christ shall rise first.", "isCorrect": true },
+        { "id": "vc6", "label": "Matthew 25:34 — Come, ye blessed of my Father, inherit the kingdom.", "isCorrect": false },
+        { "id": "vc7", "label": "1 Thessalonians 4:17 — We which are alive shall be caught up together.", "isCorrect": true },
+        { "id": "vc8", "label": "James 2:18 — Show me thy faith without thy works.", "isCorrect": false }
+      ],
+      "verseRefs": ["1 Thessalonians 4:13-18"],
+      "explanation": "Paul describes the order of resurrection: the dead in Christ rise first, then living believers are caught up to meet the Lord in the air."
+    },
+    {
+      "id": "r6",
+      "roundType": "order",
+      "category": "reward",
+      "promptText": "Arrange these events in their prophetic order according to Scripture.",
+      "items": [
+        { "id": "e1", "label": "Christ returns with a shout" },
+        { "id": "e2", "label": "Dead in Christ rise first" },
+        { "id": "e3", "label": "Living believers caught up" },
+        { "id": "e4", "label": "Together with the Lord forever" }
+      ],
+      "verseRefs": ["1 Thessalonians 4:16-17"],
+      "explanation": "Paul outlines the sequence: the Lord descends with a shout, the dead rise, then living believers are caught up, and all are together with the Lord forever."
+    },
+    {
+      "id": "r7",
+      "roundType": "match",
+      "category": "readiness",
+      "promptText": "Match each promise with the correct book of the Bible.",
+      "items": [
+        { "id": "p1", "label": "He that overcometh shall inherit all things", "matchKey": "Revelation" },
+        { "id": "p2", "label": "I will show thee my faith by my works", "matchKey": "James" },
+        { "id": "p3", "label": "Inasmuch as ye have done it unto the least of these", "matchKey": "Matthew" },
+        { "id": "p4", "label": "The Lord himself shall descend from heaven", "matchKey": "1 Thessalonians" }
+      ],
+      "verseRefs": ["Revelation 21:7", "James 2:18", "Matthew 25:40", "1 Thessalonians 4:16"],
+      "explanation": "Knowing which book contains each promise helps build a stronger Scripture foundation for teaching and application."
+    },
+    {
+      "id": "r8",
+      "roundType": "short-answer",
+      "category": "church",
+      "promptText": "What does Revelation 21:7 promise to those who overcome, and how does this connect to the theme of the Church Triumphant?",
+      "expectedAnswer": "inherit|all things|God|son|overcome|triumph|victory|church",
+      "verseRefs": ["Revelation 21:7"],
+      "explanation": "Revelation 21:7 promises that overcomers will inherit all things and have God as their Father. The Church Triumphant is the victorious body of believers who persevere in faith."
+    },
+    {
+      "id": "r9",
+      "roundType": "verse-clue",
+      "category": "works",
+      "promptText": "Which of these verses emphasize the importance of practical action alongside faith?",
+      "items": [
+        { "id": "vc9", "label": "James 2:15-16 — If a brother be naked and destitute of daily food...", "isCorrect": true },
+        { "id": "vc10", "label": "Matthew 25:35 — I was hungry and ye gave me meat.", "isCorrect": true },
+        { "id": "vc11", "label": "Revelation 21:4 — God shall wipe away all tears.", "isCorrect": false },
+        { "id": "vc12", "label": "1 Thessalonians 4:13 — I would not have you to be ignorant.", "isCorrect": false }
+      ],
+      "verseRefs": ["James 2:15-16", "Matthew 25:35"],
+      "explanation": "Both James and Matthew emphasize that genuine faith manifests in practical care for others' physical and spiritual needs."
+    },
+    {
+      "id": "r10",
+      "roundType": "short-answer",
+      "category": "readiness",
+      "promptText": "Summarize in one or two sentences how this lesson's Scriptures connect witness, works, and the hope of Christ's return.",
+      "expectedAnswer": "witness|works|faith|hope|return|readiness|serve|Christ|resurrection",
+      "verseRefs": ["Matthew 25:31-40", "James 2:15-18", "1 Thessalonians 4:13-18", "Revelation 21:7"],
+      "explanation": "The lesson teaches that active witness and works are the natural fruit of resurrection hope. Those who serve others serve Christ, and the promise of His return motivates readiness and faithful living."
+    }
+  ],
+  "scoring": {
+    "mode": "mastery",
+    "maxScore": 150,
+    "hintPenalty": 5,
+    "timeBonus": false
+  },
+  "accessibility": {
+    "hasNarration": false,
+    "hasKeyboardSupport": true,
+    "hasReducedMotionMode": true
+  }
+}

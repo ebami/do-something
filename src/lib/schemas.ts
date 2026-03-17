@@ -378,3 +378,78 @@ export const ScriptureReasoningContentSchema = BaseGameContentSchema.extend({
 export function validateScriptureReasoningContent(raw: unknown) {
   return ScriptureReasoningContentSchema.parse(raw);
 }
+
+/* ------------------------------------------------------------------ */
+/*  Scripture Mastery Zod schema                                        */
+/* ------------------------------------------------------------------ */
+
+export const ScriptureMasteryItemSchema = z.object({
+  id: z.string().min(1),
+  label: z.string().min(1),
+  isCorrect: z.boolean().optional(),
+  matchKey: z.string().optional(),
+});
+
+export const ScriptureMasteryRoundSchema = z.object({
+  id: z.string().min(1),
+  roundType: z.enum(["verse-clue", "match", "order", "short-answer"]),
+  category: z.string().min(1),
+  promptText: z.string().min(1),
+  verseRefs: z.array(z.string().min(1)).optional(),
+  items: z.array(ScriptureMasteryItemSchema).optional(),
+  expectedAnswer: z.string().optional(),
+  explanation: z.string().min(1),
+});
+
+export const ScriptureMasteryContentSchema = BaseGameContentSchema.extend({
+  gameType: z.literal("scripture-mastery"),
+  rounds: z.array(ScriptureMasteryRoundSchema).min(1, "Scripture Mastery must have at least 1 round"),
+}).refine(
+  (data) => {
+    // verse-clue and match rounds must have items with at least one correct
+    for (const round of data.rounds) {
+      if (round.roundType === "verse-clue" || round.roundType === "match") {
+        if (!round.items || round.items.length < 2) return false;
+      }
+    }
+    return true;
+  },
+  { message: "verse-clue and match rounds must have at least 2 items" }
+).refine(
+  (data) => {
+    // order rounds must have items (at least 2 to order)
+    for (const round of data.rounds) {
+      if (round.roundType === "order") {
+        if (!round.items || round.items.length < 2) return false;
+      }
+    }
+    return true;
+  },
+  { message: "order rounds must have at least 2 items" }
+).refine(
+  (data) => {
+    // short-answer rounds must have expectedAnswer
+    for (const round of data.rounds) {
+      if (round.roundType === "short-answer") {
+        if (!round.expectedAnswer || round.expectedAnswer.trim().length === 0) return false;
+      }
+    }
+    return true;
+  },
+  { message: "short-answer rounds must have an expectedAnswer" }
+).refine(
+  (data) => {
+    // Validate unique round ids
+    const ids = data.rounds.map((r) => r.id);
+    return new Set(ids).size === ids.length;
+  },
+  { message: "Round ids must be unique" }
+);
+
+/**
+ * Validate a raw JSON blob as a ScriptureMasteryContent pack.
+ * Returns the parsed data on success or throws a descriptive Zod error.
+ */
+export function validateScriptureMasteryContent(raw: unknown) {
+  return ScriptureMasteryContentSchema.parse(raw);
+}

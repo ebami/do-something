@@ -186,3 +186,129 @@ export function computeReasoningMastery(
   if (pct >= 0.6) return "growing";
   return "beginning";
 }
+
+/* ------------------------------------------------------------------ */
+/*  Scripture Mastery scoring logic                                     */
+/* ------------------------------------------------------------------ */
+
+/**
+ * Score a single mastery round based on round type.
+ *
+ * - verse-clue / match: proportion of correct selections
+ * - order: 1 if exact order, 0.5 if ≥50% correct positions, else 0
+ * - short-answer: keyword-based rubric match
+ *
+ * Returns a score in [0, pointsPerRound].
+ */
+export function computeMasteryRoundScore(
+  roundType: "verse-clue" | "match" | "order" | "short-answer",
+  correctSelections: number,
+  totalExpected: number,
+  pointsPerRound: number,
+  hintPenalty: number = 0
+): number {
+  if (totalExpected === 0) return 0;
+  const ratio = Math.min(1, correctSelections / totalExpected);
+  const raw = ratio * pointsPerRound;
+  return Math.max(0, Math.round(raw - hintPenalty));
+}
+
+/**
+ * Score an order round by checking how many items are in the correct position.
+ */
+export function computeOrderScore(
+  playerOrder: string[],
+  correctOrder: string[],
+  pointsPerRound: number,
+  hintPenalty: number = 0
+): number {
+  if (correctOrder.length === 0) return 0;
+  let correctPositions = 0;
+  for (let i = 0; i < correctOrder.length; i++) {
+    if (playerOrder[i] === correctOrder[i]) correctPositions++;
+  }
+  const ratio = correctPositions / correctOrder.length;
+  const raw = ratio * pointsPerRound;
+  return Math.max(0, Math.round(raw - hintPenalty));
+}
+
+/**
+ * Score a short-answer round by checking keyword matches.
+ *
+ * Splits the expected answer into keywords and checks how many
+ * appear in the player's response (case-insensitive).
+ */
+export function computeShortAnswerScore(
+  playerAnswer: string,
+  expectedAnswer: string,
+  pointsPerRound: number,
+  hintPenalty: number = 0
+): number {
+  const keywords = expectedAnswer
+    .toLowerCase()
+    .split(/[,;|]+/)
+    .map((k) => k.trim())
+    .filter(Boolean);
+  if (keywords.length === 0) return 0;
+  const lower = playerAnswer.toLowerCase();
+  const matches = keywords.filter((kw) => lower.includes(kw)).length;
+  const ratio = matches / keywords.length;
+  const raw = ratio * pointsPerRound;
+  return Math.max(0, Math.round(raw - hintPenalty));
+}
+
+/**
+ * Calculate overall mastery total across all scripture mastery rounds.
+ */
+export function computeScriptureMasteryTotal(
+  roundScores: number[],
+  maxScore: number
+): number {
+  const total = roundScores.reduce((sum, s) => sum + s, 0);
+  return Math.min(maxScore, Math.max(0, total));
+}
+
+/**
+ * Produce a mastery label for Scripture Mastery.
+ *
+ * - "exemplary"  ≥ 80 % of max score
+ * - "growing"    ≥ 50 %
+ * - "beginning"  < 50 %
+ */
+export function computeScriptureMasteryLabel(
+  score: number,
+  maxScore: number
+): "exemplary" | "growing" | "beginning" {
+  if (maxScore <= 0) return "beginning";
+  const pct = score / maxScore;
+  if (pct >= 0.8) return "exemplary";
+  if (pct >= 0.5) return "growing";
+  return "beginning";
+}
+
+/**
+ * Aggregate mastery results by category.
+ * Returns a map from category to { earned, possible, percentage }.
+ */
+export function aggregateCategoryMastery(
+  roundCategories: string[],
+  roundScores: number[],
+  roundMaxScores: number[]
+): Record<string, { earned: number; possible: number; percentage: number }> {
+  const map: Record<string, { earned: number; possible: number }> = {};
+  for (let i = 0; i < roundCategories.length; i++) {
+    const cat = roundCategories[i];
+    if (!map[cat]) map[cat] = { earned: 0, possible: 0 };
+    map[cat].earned += roundScores[i];
+    map[cat].possible += roundMaxScores[i];
+  }
+  const result: Record<string, { earned: number; possible: number; percentage: number }> = {};
+  for (const [cat, { earned, possible }] of Object.entries(map)) {
+    result[cat] = {
+      earned,
+      possible,
+      percentage: possible > 0 ? Math.round((earned / possible) * 100) : 0,
+    };
+  }
+  return result;
+}
