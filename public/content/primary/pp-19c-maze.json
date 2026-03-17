@@ -1,0 +1,182 @@
+{
+  "id": "pp-19c-right-choice-maze",
+  "ageBand": "6-8",
+  "gameType": "right-choice-maze",
+  "route": "/games/primary/right-choice-maze/pp-19c",
+  "title": "Choose the Helping Path",
+  "lessonTitle": "Doing Special Things",
+  "lessonRef": "PP_19c",
+  "unitRef": "Unit-19",
+  "scripture": [
+    "Matthew 25:31-46"
+  ],
+  "keyVerse": "Choose you this day whom ye will serve. — Joshua 24:15",
+  "summary": "Helpful choices lead the way. Walk the path of kindness and see where it takes you!",
+  "teacherNotes": [
+    "Each node presents a real-life scenario children might face.",
+    "Use wrong-answer feedback as discussion starters in class.",
+    "The maze is intentionally linear so younger readers don't get lost.",
+    "Relate each scenario back to the sheep and goats parable."
+  ],
+  "startNodeId": "n1",
+  "nodes": [
+    {
+      "id": "n1",
+      "mapX": 0,
+      "mapY": 0,
+      "promptText": "Mrs. Johnson dropped her groceries on the sidewalk. What should Sammy do?",
+      "options": [
+        {
+          "id": "n1-help",
+          "label": "Help pick them up 🤝",
+          "isCorrect": true,
+          "nextNodeId": "n2",
+          "feedbackText": "Yes! Helping others is what Jesus wants us to do. The Bible says when we help someone in need, it is like helping Jesus Himself."
+        },
+        {
+          "id": "n1-leave",
+          "label": "Walk away quickly 🚶",
+          "isCorrect": false,
+          "feedbackText": "Hmm, Mrs. Johnson needs help right now. Jesus taught us to care for people who need us. Let's try again!"
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "mapX": 1,
+      "mapY": 1,
+      "promptText": "A new kid at school is sitting alone at lunch. What should Sammy do?",
+      "options": [
+        {
+          "id": "n2-ignore",
+          "label": "Ignore them 😶",
+          "isCorrect": false,
+          "feedbackText": "The new kid might be feeling lonely. Jesus said 'I was a stranger and you welcomed me.' Let's be welcoming!"
+        },
+        {
+          "id": "n2-sit",
+          "label": "Sit with them and say hi 👋",
+          "isCorrect": true,
+          "nextNodeId": "n3",
+          "feedbackText": "Wonderful! Welcoming a stranger is one of the special things Jesus talked about. You made a new friend!"
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "mapX": 2,
+      "mapY": 0,
+      "promptText": "Sammy's little sister is sick and wants someone to read her a story. But Sammy's favorite show is on TV.",
+      "options": [
+        {
+          "id": "n3-read",
+          "label": "Read her a story 📖",
+          "isCorrect": true,
+          "nextNodeId": "n4",
+          "feedbackText": "Great choice! Taking care of someone who is sick is exactly what the Good Shepherd does for His sheep."
+        },
+        {
+          "id": "n3-tv",
+          "label": "Keep watching TV 📺",
+          "isCorrect": false,
+          "feedbackText": "Sammy's sister is not feeling well and could really use some company. Jesus said 'I was sick and you visited me.' Let's try the kind choice!"
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "mapX": 3,
+      "mapY": 1,
+      "promptText": "Sammy found a jacket on the playground. It belongs to a classmate who went home early.",
+      "options": [
+        {
+          "id": "n4-keep",
+          "label": "Keep it for yourself 🧥",
+          "isCorrect": false,
+          "feedbackText": "That jacket belongs to someone else. Jesus wants us to be honest and return things that aren't ours. Try again!"
+        },
+        {
+          "id": "n4-return",
+          "label": "Give it to the teacher to return 🏫",
+          "isCorrect": true,
+          "nextNodeId": "n5",
+          "feedbackText": "Honest and helpful! Doing the right thing even when no one is watching shows we are following Jesus."
+        }
+      ]
+    },
+    {
+      "id": "n5",
+      "mapX": 4,
+      "mapY": 0,
+      "promptText": "Sammy's mom asks for help setting the table for dinner. Sammy is playing a game.",
+      "options": [
+        {
+          "id": "n5-help",
+          "label": "Help set the table 🍽️",
+          "isCorrect": true,
+          "nextNodeId": "n6",
+          "feedbackText": "Being obedient and helpful at home is a wonderful way to serve Jesus every day!"
+        },
+        {
+          "id": "n5-refuse",
+          "label": "Say 'not right now' 🎮",
+          "isCorrect": false,
+          "feedbackText": "Mom could really use the help. When we serve our family cheerfully, we are serving Jesus too. Let's choose to help!"
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "mapX": 5,
+      "mapY": 1,
+      "promptText": "At Sunday School, the teacher asks who wants to help clean up after class.",
+      "options": [
+        {
+          "id": "n6-volunteer",
+          "label": "Volunteer to help! ✋",
+          "isCorrect": true,
+          "nextNodeId": "n7",
+          "feedbackText": "Awesome! Volunteering to help shows you have a servant's heart, just like Jesus taught."
+        },
+        {
+          "id": "n6-hide",
+          "label": "Pretend not to hear 🙈",
+          "isCorrect": false,
+          "feedbackText": "Helping at church is a great way to serve! Jesus said the smallest acts of kindness matter. Let's volunteer!"
+        }
+      ]
+    },
+    {
+      "id": "n7",
+      "mapX": 6,
+      "mapY": 0,
+      "promptText": "🌟 You made it to the end of the Helping Path! You showed that choosing kindness and helpfulness is how we serve Jesus every day.",
+      "options": [
+        {
+          "id": "n7-done",
+          "label": "Celebrate! 🎉",
+          "isCorrect": true,
+          "feedbackText": "You are a true helper! Remember: 'Choose you this day whom ye will serve.' — Joshua 24:15"
+        },
+        {
+          "id": "n7-review",
+          "label": "Look back at my journey 🔍",
+          "isCorrect": true,
+          "feedbackText": "You made so many good choices! Every kind act is like serving Jesus Himself."
+        }
+      ],
+      "isGoal": true
+    }
+  ],
+  "scoring": {
+    "mode": "stars",
+    "maxStars": 3,
+    "hintPenalty": 0,
+    "timeBonus": false
+  },
+  "accessibility": {
+    "hasNarration": false,
+    "hasKeyboardSupport": true,
+    "hasReducedMotionMode": true
+  }
+}

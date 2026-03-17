@@ -1,0 +1,241 @@
+{
+  "id": "search-jr-081-scripture-reasoning",
+  "ageBand": "13-17",
+  "gameType": "scripture-reasoning",
+  "route": "/games/search-jr/scripture-reasoning/s-081",
+  "title": "Reason from the Word",
+  "lessonTitle": "Feet / The Church Triumphant",
+  "lessonRef": "Lesson 081",
+  "unitRef": "Junior Book 21",
+  "scripture": [
+    "Matthew 25:31-40",
+    "James 2:15-18",
+    "1 Thessalonians 4:13-18",
+    "Revelation 12:11"
+  ],
+  "keyVerse": "They overcame him by the blood of the Lamb, and by the word of their testimony. — Revelation 12:11",
+  "summary": "Choose Scripture that best supports the truth. Select the right verse cards, order your evidence, and build a clear explanation.",
+  "teacherNotes": [
+    "Encourage students to discuss why distractors are weaker, not just wrong.",
+    "Model answers are guides—accept well-reasoned alternatives.",
+    "Use the sentence starters to help less confident students participate."
+  ],
+  "rounds": [
+    {
+      "id": "faith-and-works",
+      "promptText": "Which verses best support the idea that faith must be seen in action?",
+      "verseCards": [
+        {
+          "id": "james-2",
+          "reference": "James 2:15-18",
+          "excerpt": "faith, if it hath not works, is dead",
+          "isCorrect": true,
+          "note": "James directly teaches that true faith produces visible action."
+        },
+        {
+          "id": "matt-25",
+          "reference": "Matthew 25:40",
+          "excerpt": "Inasmuch as ye have done it unto one of the least of these my brethren, ye have done it unto me.",
+          "isCorrect": true,
+          "note": "Jesus identifies Himself with those served through acts of faith."
+        },
+        {
+          "id": "rev-12",
+          "reference": "Revelation 12:11",
+          "excerpt": "And they overcame him by the blood of the Lamb, and by the word of their testimony.",
+          "isCorrect": false,
+          "note": "This verse speaks of overcoming through testimony rather than demonstrating faith through works."
+        },
+        {
+          "id": "1thess-4",
+          "reference": "1 Thessalonians 4:13-14",
+          "excerpt": "For if we believe that Jesus died and rose again, even so them also which sleep in Jesus will God bring with him.",
+          "isCorrect": false,
+          "note": "This verse is about the resurrection hope, not about faith shown through works."
+        }
+      ],
+      "minCorrectSelections": 2,
+      "modelAnswer": "James 2 teaches that faith must be accompanied by works—faith without action is dead. Matthew 25 shows Jesus identifying with acts done for others, proving that genuine faith produces compassionate deeds.",
+      "sentenceStarters": [
+        "These verses show that...",
+        "One reason is...",
+        "Therefore..."
+      ]
+    },
+    {
+      "id": "overcoming-testimony",
+      "promptText": "Which verses best explain how believers overcome spiritual opposition?",
+      "verseCards": [
+        {
+          "id": "rev-12-overcome",
+          "reference": "Revelation 12:11",
+          "excerpt": "And they overcame him by the blood of the Lamb, and by the word of their testimony; and they loved not their lives unto the death.",
+          "isCorrect": true,
+          "note": "This verse directly names the means of overcoming: the blood, testimony, and sacrifice."
+        },
+        {
+          "id": "james-2-overcome",
+          "reference": "James 2:17",
+          "excerpt": "Even so faith, if it hath not works, is dead, being alone.",
+          "isCorrect": false,
+          "note": "While works demonstrate faith, this verse does not specifically address overcoming spiritual opposition."
+        },
+        {
+          "id": "matt-25-sheep",
+          "reference": "Matthew 25:34",
+          "excerpt": "Come, ye blessed of my Father, inherit the kingdom prepared for you from the foundation of the world.",
+          "isCorrect": true,
+          "note": "Those who lived faithfully receive the promised kingdom—this shows the result of overcoming."
+        },
+        {
+          "id": "1thess-4-caught",
+          "reference": "1 Thessalonians 4:17",
+          "excerpt": "Then we which are alive and remain shall be caught up together with them in the clouds, to meet the Lord in the air.",
+          "isCorrect": false,
+          "note": "This describes the rapture event, not the process of overcoming opposition."
+        }
+      ],
+      "minCorrectSelections": 2,
+      "modelAnswer": "Revelation 12:11 reveals three weapons of overcoming: the blood of the Lamb, personal testimony, and willingness to sacrifice. Matthew 25:34 shows the ultimate reward for those who endure faithfully.",
+      "sentenceStarters": [
+        "Believers overcome by...",
+        "The key evidence is...",
+        "This matters because..."
+      ]
+    },
+    {
+      "id": "readiness-return",
+      "promptText": "Which verses best support the need to be spiritually ready for Christ's return?",
+      "verseCards": [
+        {
+          "id": "1thess-ready",
+          "reference": "1 Thessalonians 4:16-17",
+          "excerpt": "For the Lord himself shall descend from heaven with a shout... and the dead in Christ shall rise first: Then we which are alive and remain shall be caught up together with them.",
+          "isCorrect": true,
+          "note": "This passage describes the event believers must be prepared for—the rapture."
+        },
+        {
+          "id": "matt-25-ready",
+          "reference": "Matthew 25:31-33",
+          "excerpt": "When the Son of man shall come in his glory... he shall separate them one from another, as a shepherd divideth his sheep from the goats.",
+          "isCorrect": true,
+          "note": "The separation at judgment underscores the urgency of readiness."
+        },
+        {
+          "id": "james-dead-faith",
+          "reference": "James 2:18",
+          "excerpt": "Shew me thy faith without thy works, and I will shew thee my faith by my works.",
+          "isCorrect": false,
+          "note": "While important, this verse addresses the nature of faith rather than readiness for Christ's return."
+        },
+        {
+          "id": "rev-12-war",
+          "reference": "Revelation 12:7",
+          "excerpt": "And there was war in heaven: Michael and his angels fought against the dragon.",
+          "isCorrect": false,
+          "note": "This describes a heavenly battle, not the believer's need for personal readiness."
+        }
+      ],
+      "minCorrectSelections": 2,
+      "modelAnswer": "1 Thessalonians 4 describes the rapture—the very event we must be ready for. Matthew 25 shows Jesus separating those who were prepared from those who were not, making readiness an urgent personal matter.",
+      "sentenceStarters": [
+        "We must be ready because...",
+        "Scripture shows that...",
+        "The consequence of unreadiness is..."
+      ]
+    },
+    {
+      "id": "caring-for-others",
+      "promptText": "Which verses best demonstrate that caring for others is central to the Christian life?",
+      "verseCards": [
+        {
+          "id": "matt-25-least",
+          "reference": "Matthew 25:35-36",
+          "excerpt": "For I was an hungred, and ye gave me meat: I was thirsty, and ye gave me drink: I was a stranger, and ye took me in: Naked, and ye clothed me.",
+          "isCorrect": true,
+          "note": "Jesus lists specific acts of care as evidence of genuine faith."
+        },
+        {
+          "id": "james-needy",
+          "reference": "James 2:15-16",
+          "excerpt": "If a brother or sister be naked, and destitute of daily food, And one of you say unto them, Depart in peace, be ye warmed and filled; notwithstanding ye give them not those things which are needful to the body; what doth it profit?",
+          "isCorrect": true,
+          "note": "James confronts empty words without caring action."
+        },
+        {
+          "id": "1thess-comfort",
+          "reference": "1 Thessalonians 4:18",
+          "excerpt": "Wherefore comfort one another with these words.",
+          "isCorrect": true,
+          "note": "Even sharing hope about the return of Christ is an act of caring for others."
+        },
+        {
+          "id": "rev-12-blood",
+          "reference": "Revelation 12:11",
+          "excerpt": "And they overcame him by the blood of the Lamb.",
+          "isCorrect": false,
+          "note": "This focuses on spiritual victory rather than practical care for others."
+        }
+      ],
+      "minCorrectSelections": 2,
+      "modelAnswer": "Matthew 25 and James 2 both insist that faith without caring for the physical needs of others is incomplete. Even 1 Thessalonians 4:18 shows that sharing hope is an act of caring.",
+      "sentenceStarters": [
+        "Caring for others matters because...",
+        "These passages teach that...",
+        "A Christian demonstrates care by..."
+      ]
+    },
+    {
+      "id": "testimony-power",
+      "promptText": "Which verses best explain the power and importance of personal testimony?",
+      "verseCards": [
+        {
+          "id": "rev-12-testimony",
+          "reference": "Revelation 12:11",
+          "excerpt": "And they overcame him by the blood of the Lamb, and by the word of their testimony.",
+          "isCorrect": true,
+          "note": "Testimony is listed alongside the blood of Christ as a weapon for overcoming."
+        },
+        {
+          "id": "matt-25-witness",
+          "reference": "Matthew 25:37-39",
+          "excerpt": "Lord, when saw we thee an hungred, and fed thee? or thirsty, and gave thee drink?",
+          "isCorrect": false,
+          "note": "This passage shows humble service rather than verbal testimony."
+        },
+        {
+          "id": "james-show-faith",
+          "reference": "James 2:18",
+          "excerpt": "I will shew thee my faith by my works.",
+          "isCorrect": true,
+          "note": "James shows that testimony is lived out—our works speak as a witness."
+        },
+        {
+          "id": "1thess-words",
+          "reference": "1 Thessalonians 4:14",
+          "excerpt": "For if we believe that Jesus died and rose again...",
+          "isCorrect": false,
+          "note": "This is a doctrinal statement rather than an example of testimony's power."
+        }
+      ],
+      "minCorrectSelections": 2,
+      "modelAnswer": "Revelation 12:11 names testimony as a direct weapon against the enemy. James 2:18 extends this by showing that lived-out faith is itself a form of testimony—our actions witness to the truth we proclaim.",
+      "sentenceStarters": [
+        "Testimony is powerful because...",
+        "We see this in...",
+        "Therefore, believers should..."
+      ]
+    }
+  ],
+  "scoring": {
+    "mode": "mastery",
+    "maxScore": 100,
+    "hintPenalty": 5,
+    "timeBonus": false
+  },
+  "accessibility": {
+    "hasNarration": false,
+    "hasKeyboardSupport": true,
+    "hasReducedMotionMode": true
+  }
+}

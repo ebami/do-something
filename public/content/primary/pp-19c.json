@@ -1,0 +1,54 @@
+{
+  "id": "pp-19c-verse-builder",
+  "ageBand": "6-8",
+  "gameType": "verse-builder",
+  "route": "/games/primary/verse-builder/pp-19c",
+  "title": "Choose This Day",
+  "lessonTitle": "Doing Special Things",
+  "lessonRef": "PP_19c",
+  "unitRef": "Unit-19",
+  "scripture": [
+    "Matthew 25:31-46"
+  ],
+  "keyVerse": "Choose you this day whom ye will serve. — Joshua 24:15",
+  "summary": "We choose whether we will serve Jesus.",
+  "teacherNotes": [
+    "Encourage children to say the verse aloud after completing the game.",
+    "Discuss what it means to 'choose to serve' in everyday life.",
+    "Relate the verse back to the parable of the sheep and the goats."
+  ],
+  "verse": {
+    "text": "Choose you this day whom ye will serve.",
+    "reference": "Joshua 24:15",
+    "chunksEasy": [
+      "Choose you",
+      "this day",
+      "whom ye",
+      "will serve."
+    ],
+    "chunksStandard": [
+      "Choose",
+      "you",
+      "this",
+      "day",
+      "whom",
+      "ye",
+      "will",
+      "serve."
+    ],
+    "lockedChunkIndexes": [
+      0
+    ]
+  },
+  "scoring": {
+    "mode": "stars",
+    "maxStars": 3,
+    "hintPenalty": 1,
+    "timeBonus": false
+  },
+  "accessibility": {
+    "hasNarration": false,
+    "hasKeyboardSupport": true,
+    "hasReducedMotionMode": true
+  }
+}

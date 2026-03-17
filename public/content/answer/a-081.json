@@ -1,0 +1,119 @@
+{
+  "id": "answer-081-missionary-quest",
+  "ageBand": "9-12",
+  "gameType": "missionary-quest",
+  "route": "/games/answer/missionary-quest/a-081",
+  "title": "Mission in Our Town",
+  "lessonTitle": "Hometown Missionaries",
+  "lessonRef": "A_081",
+  "unitRef": "Unit-07",
+  "scripture": [
+    "Matthew 25:31-40",
+    "James 2:15-18"
+  ],
+  "keyVerse": "How beautiful upon the mountains are the feet of him that bringeth good tidings. — Isaiah 52:7",
+  "summary": "Our feet can serve God right where we live.",
+  "teacherNotes": [
+    "Discuss how mission work is not only overseas but also in our own community.",
+    "Ask students to name practical ways they can be missionaries at home.",
+    "Use James 2:15-18 to connect faith with action.",
+    "Encourage students to think of one person they can help this week."
+  ],
+  "locations": [
+    {
+      "id": "neighbor-house",
+      "name": "Ariel's House",
+      "description": "A friend cannot get to Sunday school.",
+      "npcName": "Ariel",
+      "task": {
+        "id": "offer-ride",
+        "type": "choice",
+        "promptText": "What is the best way to help Ariel come to Sunday school?",
+        "verseRefs": ["Matthew 25:40"],
+        "options": [
+          { "id": "ride", "label": "Offer a ride with your family", "isCorrect": true },
+          { "id": "ignore", "label": "Do nothing about it", "isCorrect": false }
+        ],
+        "resolutionText": "Practical help can open a way for someone to come closer to God. When we help others attend church, we are being hometown missionaries!"
+      }
+    },
+    {
+      "id": "elderly-home",
+      "name": "Mrs. Henderson's House",
+      "description": "An elderly neighbor has been feeling isolated and lonely.",
+      "unlockedBy": ["neighbor-house"],
+      "npcName": "Mrs. Henderson",
+      "task": {
+        "id": "visit-elderly",
+        "type": "choice",
+        "promptText": "Mrs. Henderson looks lonely. How can you serve her today?",
+        "verseRefs": ["Matthew 25:36"],
+        "options": [
+          { "id": "visit", "label": "Visit and read Scripture with her", "isCorrect": true },
+          { "id": "wave", "label": "Just wave from the street", "isCorrect": false }
+        ],
+        "resolutionText": "Visiting the lonely is a beautiful act of service. Jesus said, 'I was sick, and ye visited me.' Taking time to be with someone who is isolated shows God's love."
+      }
+    },
+    {
+      "id": "park",
+      "name": "City Park",
+      "description": "Some kids are playing but one is sitting alone on a bench.",
+      "unlockedBy": ["neighbor-house"],
+      "npcName": "Marcus",
+      "task": {
+        "id": "encourage-kid",
+        "type": "choice",
+        "promptText": "Marcus is sitting by himself at the park. What should you do?",
+        "verseRefs": ["James 2:15-16"],
+        "options": [
+          { "id": "invite", "label": "Invite him to play and tell him about Sunday school", "isCorrect": true },
+          { "id": "walk-by", "label": "Keep walking past him", "isCorrect": false }
+        ],
+        "resolutionText": "Reaching out to someone alone shows God's love in action. James reminds us that faith without works is dead. Inviting others is real mission work!"
+      }
+    },
+    {
+      "id": "food-pantry",
+      "name": "Community Food Pantry",
+      "description": "The local food pantry needs volunteers to sort donations.",
+      "unlockedBy": ["elderly-home", "park"],
+      "npcName": "Pastor Williams",
+      "task": {
+        "id": "serve-pantry",
+        "type": "choice",
+        "promptText": "Pastor Williams asks if you can help sort food for families in need. What do you say?",
+        "verseRefs": ["James 2:17", "Matthew 25:35"],
+        "options": [
+          { "id": "help", "label": "Yes! I want to help feed the hungry.", "isCorrect": true },
+          { "id": "busy", "label": "Sorry, I'm too busy today.", "isCorrect": false }
+        ],
+        "resolutionText": "When we feed the hungry, we serve Jesus Himself. Faith and works go hand in hand. The food pantry is a place where mission happens every day."
+      }
+    },
+    {
+      "id": "school",
+      "name": "School Playground",
+      "description": "A classmate is upset because other kids made fun of them.",
+      "unlockedBy": ["park"],
+      "npcName": "Jordan",
+      "task": {
+        "id": "encourage-classmate",
+        "type": "choice",
+        "promptText": "Jordan is crying on the playground. Other kids were mean. What can you do?",
+        "verseRefs": ["Matthew 25:40"],
+        "options": [
+          { "id": "comfort", "label": "Comfort Jordan and share a kind word from the Bible", "isCorrect": true },
+          { "id": "avoid", "label": "Avoid Jordan so others don't make fun of you too", "isCorrect": false }
+        ],
+        "resolutionText": "Standing with someone who is hurting shows the love of Christ. 'Inasmuch as ye have done it unto one of the least of these my brethren, ye have done it unto me.'"
+      }
+    }
+  ],
+  "scoring": {
+    "mode": "points",
+    "maxScore": 120,
+    "hintPenalty": 5,
+    "timeBonus": false
+  }
+}

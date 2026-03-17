@@ -1,0 +1,330 @@
+{
+  "id": "search-jr-081-faith-decisions",
+  "ageBand": "13-17",
+  "gameType": "faith-decisions",
+  "route": "/games/search-jr/faith-decisions/s-081",
+  "title": "Feet in Action",
+  "lessonTitle": "Feet",
+  "lessonRef": "S_081",
+  "scripture": [
+    "Matthew 25:31-40",
+    "James 2:15-18"
+  ],
+  "keyVerse": "And they went forth, and preached every where, the Lord working with them, and confirming the word with signs following. — Mark 16:20",
+  "summary": "Faith should move us to action. Walk through real-life scenarios and decide how your feet will carry the Gospel.",
+  "scoring": {
+    "mode": "mastery",
+    "maxScore": 20,
+    "hintPenalty": 0,
+    "timeBonus": false
+  },
+  "startNodeId": "n1",
+  "nodes": [
+    {
+      "id": "n1",
+      "title": "The Missed Opportunity",
+      "promptText": "A classmate says church is pointless. What do you do?",
+      "verseRefs": ["1 Peter 1:8", "Mark 16:20"],
+      "options": [
+        {
+          "id": "speak",
+          "label": "Share your testimony respectfully",
+          "nextNodeId": "n2",
+          "consequenceText": "You choose witness over silence. Your classmate listens, surprised by your honesty.",
+          "reflectionTag": "witness",
+          "scoreDelta": 2
+        },
+        {
+          "id": "shrug",
+          "label": "Say nothing and move on",
+          "nextNodeId": "n3",
+          "consequenceText": "The moment passes, and no witness is given. Later you wonder what you could have said.",
+          "reflectionTag": "silence",
+          "scoreDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "title": "After the Conversation",
+      "promptText": "Your classmate seems curious and asks to know more. How do you follow up?",
+      "verseRefs": ["Romans 10:15", "Matthew 28:19"],
+      "options": [
+        {
+          "id": "invite",
+          "label": "Invite them to youth group this week",
+          "nextNodeId": "n4",
+          "consequenceText": "You take a practical step to include them. Faith is becoming action.",
+          "reflectionTag": "service",
+          "scoreDelta": 2
+        },
+        {
+          "id": "wait",
+          "label": "Tell them to look it up online",
+          "nextNodeId": "n5",
+          "consequenceText": "You point them in a direction but miss the chance for personal connection.",
+          "reflectionTag": "passive",
+          "scoreDelta": 1
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "title": "A Second Chance",
+      "promptText": "A few days later, you see the same classmate eating alone at lunch. What do you do?",
+      "verseRefs": ["James 2:15-16", "Matthew 25:35"],
+      "options": [
+        {
+          "id": "sit",
+          "label": "Sit with them and start a conversation",
+          "nextNodeId": "n4",
+          "consequenceText": "You choose compassion. Sometimes service starts with showing up.",
+          "reflectionTag": "service",
+          "scoreDelta": 2
+        },
+        {
+          "id": "walk-past",
+          "label": "Walk past and sit with your friends",
+          "nextNodeId": "n5",
+          "consequenceText": "Comfort wins over compassion. The opportunity fades.",
+          "reflectionTag": "comfort",
+          "scoreDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "title": "The Neighbourhood Need",
+      "promptText": "Your church announces a food drive for families in need. You have a busy week ahead. What do you do?",
+      "verseRefs": ["James 2:17", "Matthew 25:37-40"],
+      "options": [
+        {
+          "id": "volunteer",
+          "label": "Sign up to help collect and deliver",
+          "nextNodeId": "n6",
+          "consequenceText": "You sacrifice some free time. Your hands and feet serve others in Jesus' name.",
+          "reflectionTag": "service",
+          "scoreDelta": 2
+        },
+        {
+          "id": "donate-only",
+          "label": "Donate money but don't volunteer your time",
+          "nextNodeId": "n7",
+          "consequenceText": "Your gift helps, but you miss the blessing of personal involvement.",
+          "reflectionTag": "partial",
+          "scoreDelta": 1
+        },
+        {
+          "id": "skip",
+          "label": "Skip it — you're too busy this week",
+          "nextNodeId": "n7",
+          "consequenceText": "Busyness crowds out the call to serve. James reminds us: faith without works is dead.",
+          "reflectionTag": "inaction",
+          "scoreDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "n5",
+      "title": "The Online Debate",
+      "promptText": "A social media post mocks Christians. Friends tag you expecting a response. How do you respond?",
+      "verseRefs": ["1 Peter 3:15", "Proverbs 15:1"],
+      "options": [
+        {
+          "id": "gracious",
+          "label": "Reply with a thoughtful, gracious explanation",
+          "nextNodeId": "n6",
+          "consequenceText": "A soft answer turns away wrath. Others notice your calm conviction.",
+          "reflectionTag": "witness",
+          "scoreDelta": 2
+        },
+        {
+          "id": "argue",
+          "label": "Fire back with a sharp comeback",
+          "nextNodeId": "n7",
+          "consequenceText": "Your passion is real, but the approach pushes people further away.",
+          "reflectionTag": "zeal-without-wisdom",
+          "scoreDelta": 0
+        },
+        {
+          "id": "delete",
+          "label": "Ignore it and scroll past",
+          "nextNodeId": "n7",
+          "consequenceText": "Not every battle is yours, but silence can also be a missed moment.",
+          "reflectionTag": "avoidance",
+          "scoreDelta": 1
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "title": "A Friend's Crisis",
+      "promptText": "A close friend confides that their parents are splitting up. They are angry at God. What do you say?",
+      "verseRefs": ["Romans 8:28", "Psalm 34:18"],
+      "options": [
+        {
+          "id": "listen",
+          "label": "Listen first, then gently share hope from Scripture",
+          "nextNodeId": "n8",
+          "consequenceText": "Your presence and patience minister more than a sermon ever could.",
+          "reflectionTag": "compassion",
+          "scoreDelta": 2
+        },
+        {
+          "id": "preach",
+          "label": "Immediately quote Romans 8:28 and tell them to trust God",
+          "nextNodeId": "n9",
+          "consequenceText": "The truth is real, but the timing and tone make it feel cold. They shut down.",
+          "reflectionTag": "poor-timing",
+          "scoreDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "n7",
+      "title": "The Uncomfortable Invitation",
+      "promptText": "Your youth pastor asks you to pray out loud for the first time at Wednesday service. How do you respond?",
+      "verseRefs": ["Hebrews 4:16", "Matthew 21:22"],
+      "options": [
+        {
+          "id": "accept",
+          "label": "Accept and pray a simple, honest prayer",
+          "nextNodeId": "n8",
+          "consequenceText": "You step out in faith. The prayer is short but genuine, and it encourages others.",
+          "reflectionTag": "courage",
+          "scoreDelta": 2
+        },
+        {
+          "id": "refuse",
+          "label": "Politely decline — you're not ready",
+          "nextNodeId": "n9",
+          "consequenceText": "It's okay to feel nervous, but stepping back also delays growth.",
+          "reflectionTag": "fear",
+          "scoreDelta": 1
+        }
+      ]
+    },
+    {
+      "id": "n8",
+      "title": "Mission Trip Sign-Up",
+      "promptText": "Your church is organising a summer outreach trip. It costs money and a week of your summer. What do you decide?",
+      "verseRefs": ["Isaiah 6:8", "Mark 16:15"],
+      "options": [
+        {
+          "id": "go",
+          "label": "Sign up and start fundraising",
+          "nextNodeId": "n10",
+          "consequenceText": "You say 'Here am I, send me.' Your feet are ready to go where God leads.",
+          "reflectionTag": "urgency",
+          "scoreDelta": 2
+        },
+        {
+          "id": "support",
+          "label": "Don't go but help fundraise for others",
+          "nextNodeId": "n11",
+          "consequenceText": "Not everyone can go, but your support makes the mission possible.",
+          "reflectionTag": "support",
+          "scoreDelta": 1
+        },
+        {
+          "id": "skip-trip",
+          "label": "Decide it's not for you this year",
+          "nextNodeId": "n11",
+          "consequenceText": "The summer passes. You wonder what stories you might have had.",
+          "reflectionTag": "hesitation",
+          "scoreDelta": 0
+        }
+      ]
+    },
+    {
+      "id": "n9",
+      "title": "A Teacher's Challenge",
+      "promptText": "In history class, your teacher says that religion causes more harm than good. Several students agree. How do you handle it?",
+      "verseRefs": ["Acts 1:8", "2 Timothy 1:7"],
+      "options": [
+        {
+          "id": "respectful",
+          "label": "Raise your hand and share a respectful counter-example",
+          "nextNodeId": "n10",
+          "consequenceText": "You model how to disagree with grace. The class listens.",
+          "reflectionTag": "courage",
+          "scoreDelta": 2
+        },
+        {
+          "id": "silent",
+          "label": "Stay quiet — it's not the right setting",
+          "nextNodeId": "n11",
+          "consequenceText": "Sometimes wisdom is knowing when to speak, but today you missed a chance to witness.",
+          "reflectionTag": "fear",
+          "scoreDelta": 0
+        },
+        {
+          "id": "after-class",
+          "label": "Talk to the teacher privately after class",
+          "nextNodeId": "n10",
+          "consequenceText": "A one-on-one conversation can be even more impactful than a public response.",
+          "reflectionTag": "wisdom",
+          "scoreDelta": 2
+        }
+      ]
+    },
+    {
+      "id": "n10",
+      "title": "The Final Step",
+      "promptText": "Looking back on your journey, a younger student asks you how to live out their faith at school. What is your advice?",
+      "verseRefs": ["Matthew 5:16", "Mark 16:20", "James 2:18"],
+      "options": [
+        {
+          "id": "show",
+          "label": "Tell them: 'Let your life be your testimony — actions speak louder'",
+          "consequenceText": "You pass on the lesson: faith moves the feet. Your journey has shaped someone else's beginning.",
+          "reflectionTag": "legacy",
+          "scoreDelta": 2
+        },
+        {
+          "id": "scripture",
+          "label": "Share a key verse and encourage them to memorise it",
+          "consequenceText": "Scripture is a strong foundation. You help them plant seeds of faith that will grow.",
+          "reflectionTag": "scripture-focus",
+          "scoreDelta": 2
+        }
+      ],
+      "isEnding": true
+    },
+    {
+      "id": "n11",
+      "title": "Reflection at the Crossroad",
+      "promptText": "You reach the end of the week and realise you played it safe more often than not. A verse comes to mind: 'Faith without works is dead.' What will you commit to?",
+      "verseRefs": ["James 2:17", "Revelation 3:15-16"],
+      "options": [
+        {
+          "id": "commit",
+          "label": "Commit to one act of service this coming week",
+          "consequenceText": "It's never too late to start. One step of faith can change everything.",
+          "reflectionTag": "renewal",
+          "scoreDelta": 2
+        },
+        {
+          "id": "think",
+          "label": "Promise to think about it more",
+          "consequenceText": "Thinking is a start, but without action, faith stays on the shelf.",
+          "reflectionTag": "delay",
+          "scoreDelta": 0
+        }
+      ],
+      "isEnding": true
+    }
+  ],
+  "reflectionPrompts": [
+    "Which choice was hardest for you?",
+    "Where do your feet take you each week?",
+    "How can those places become mission fields?",
+    "What is one act of faith you can take this week?"
+  ],
+  "teacherNotes": [
+    "Use the path summary to discuss why students chose certain options.",
+    "Highlight that there are no harsh failures — every choice teaches something.",
+    "Connect the reflection tags (witness, service, urgency) back to the lesson theme.",
+    "Encourage students to share which scenario felt most realistic."
+  ]
+}
