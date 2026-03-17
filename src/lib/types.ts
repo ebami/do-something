@@ -217,6 +217,41 @@ export type ScriptureMasteryContent = BaseGameContent & {
 };
 
 /* ------------------------------------------------------------------ */
+/*  Spiritual Growth Simulator content model                            */
+/* ------------------------------------------------------------------ */
+
+export type SpiritualGrowthAttribute = {
+  id: string;
+  label: string;
+  start: number;
+  min: number;
+  max: number;
+};
+
+export type SpiritualGrowthOption = {
+  id: string;
+  label: string;
+  attributeEffects: Record<string, number>;
+  resultText: string;
+};
+
+export type SpiritualGrowthEvent = {
+  id: string;
+  day: number;
+  title: string;
+  promptText: string;
+  verseRefs: string[];
+  options: SpiritualGrowthOption[];
+};
+
+export type SpiritualGrowthSimContent = BaseGameContent & {
+  gameType: "spiritual-growth-simulator";
+  attributes: SpiritualGrowthAttribute[];
+  events: SpiritualGrowthEvent[];
+  debriefPrompts: string[];
+};
+
+/* ------------------------------------------------------------------ */
 /*  LocalStorage models                                                */
 /* ------------------------------------------------------------------ */
 

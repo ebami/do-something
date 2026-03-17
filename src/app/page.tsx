@@ -79,6 +79,12 @@ export default function Home() {
             description="Identify, connect, and order verses to demonstrate mastery of doctrinal and practical themes."
             scripture="Matthew 25:31-40; James 2:15-18; Revelation 21:7"
           />
+          <GameCard
+            href="/games/search-sr/spiritual-growth-sim/sr-081"
+            title="Walk Worthily"
+            description="Make daily choices across a simulated week and see how they shape your spiritual growth."
+            scripture="Matthew 25:31-40; James 2:15-18; Revelation 21:7"
+          />
         </div>
       </section>
     </main>

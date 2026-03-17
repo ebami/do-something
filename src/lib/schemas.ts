@@ -453,3 +453,79 @@ export const ScriptureMasteryContentSchema = BaseGameContentSchema.extend({
 export function validateScriptureMasteryContent(raw: unknown) {
   return ScriptureMasteryContentSchema.parse(raw);
 }
+
+/* ------------------------------------------------------------------ */
+/*  Spiritual Growth Simulator Zod schema                               */
+/* ------------------------------------------------------------------ */
+
+export const SpiritualGrowthAttributeSchema = z.object({
+  id: z.string().min(1),
+  label: z.string().min(1),
+  start: z.number(),
+  min: z.number(),
+  max: z.number(),
+});
+
+export const SpiritualGrowthOptionSchema = z.object({
+  id: z.string().min(1),
+  label: z.string().min(1),
+  attributeEffects: z.record(z.string(), z.number()),
+  resultText: z.string().min(1),
+});
+
+export const SpiritualGrowthEventSchema = z.object({
+  id: z.string().min(1),
+  day: z.number().int().min(1),
+  title: z.string().min(1),
+  promptText: z.string().min(1),
+  verseRefs: z.array(z.string().min(1)).min(1, "Each event must have at least 1 verse reference"),
+  options: z
+    .array(SpiritualGrowthOptionSchema)
+    .min(2, "Each event must have at least 2 options"),
+});
+
+export const SpiritualGrowthSimContentSchema = BaseGameContentSchema.extend({
+  gameType: z.literal("spiritual-growth-simulator"),
+  attributes: z
+    .array(SpiritualGrowthAttributeSchema)
+    .min(1, "At least 1 attribute is required"),
+  events: z
+    .array(SpiritualGrowthEventSchema)
+    .min(7, "Spiritual Growth Simulator must have at least 7 events")
+    .max(12, "Spiritual Growth Simulator must have at most 12 events"),
+  debriefPrompts: z
+    .array(z.string().min(1))
+    .min(1, "At least 1 debrief prompt is required"),
+}).refine(
+  (data) => {
+    const attrIds = new Set(data.attributes.map((a) => a.id));
+    for (const event of data.events) {
+      for (const opt of event.options) {
+        for (const key of Object.keys(opt.attributeEffects)) {
+          if (!attrIds.has(key)) return false;
+        }
+      }
+    }
+    return true;
+  },
+  { message: "attributeEffects keys must reference existing attribute ids" }
+).refine(
+  (data) => {
+    for (const attr of data.attributes) {
+      if (attr.min > attr.max) return false;
+      if (attr.start < attr.min || attr.start > attr.max) return false;
+    }
+    return true;
+  },
+  { message: "Attribute start must be within min and max range" }
+).refine(
+  (data) => {
+    const ids = data.events.map((e) => e.id);
+    return new Set(ids).size === ids.length;
+  },
+  { message: "Event ids must be unique" }
+);
+
+export function validateSpiritualGrowthSimContent(raw: unknown) {
+  return SpiritualGrowthSimContentSchema.parse(raw);
+}

@@ -1,5 +1,5 @@
-import { validateVerseBuilderContent, validateRightChoiceMazeContent, validateMissionaryQuestContent, validateFaithDecisionsContent, validateScriptureReasoningContent, validateScriptureMasteryContent } from "./schemas";
-import type { VerseBuilderContent, RightChoiceMazeContent, MissionaryQuestContent, FaithDecisionsContent, ScriptureReasoningContent, ScriptureMasteryContent } from "./types";
+import { validateVerseBuilderContent, validateRightChoiceMazeContent, validateMissionaryQuestContent, validateFaithDecisionsContent, validateScriptureReasoningContent, validateScriptureMasteryContent, validateSpiritualGrowthSimContent } from "./schemas";
+import type { VerseBuilderContent, RightChoiceMazeContent, MissionaryQuestContent, FaithDecisionsContent, ScriptureReasoningContent, ScriptureMasteryContent, SpiritualGrowthSimContent } from "./types";
 
 /* ------------------------------------------------------------------ */
 /*  Content loader – resolves a lesson-id to a validated content pack  */
@@ -119,4 +119,22 @@ export async function loadScriptureMasteryContent(
   }
   const raw: unknown = await res.json();
   return validateScriptureMasteryContent(raw);
+}
+
+/**
+ * Load and validate a Spiritual Growth Simulator content pack by lesson id.
+ *
+ * Content packs live under `content/search-sr/<lessonId>-growth-sim.json`.
+ */
+export async function loadSpiritualGrowthSimContent(
+  lessonId: string
+): Promise<SpiritualGrowthSimContent> {
+  const res = await fetch(`/content/search-sr/${lessonId}-growth-sim.json`);
+  if (!res.ok) {
+    throw new Error(
+      `Spiritual Growth Sim content pack not found for lessonId "${lessonId}" (HTTP ${res.status})`
+    );
+  }
+  const raw: unknown = await res.json();
+  return validateSpiritualGrowthSimContent(raw);
 }

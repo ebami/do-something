@@ -1,0 +1,223 @@
+{
+  "id": "search-sr-081-spiritual-growth-sim",
+  "ageBand": "18+",
+  "gameType": "spiritual-growth-simulator",
+  "route": "/games/search-sr/spiritual-growth-sim/sr-081",
+  "title": "Walk Worthily",
+  "lessonTitle": "Feet / The Church Triumphant",
+  "scripture": [
+    "Matthew 25:31-40",
+    "James 2:15-18",
+    "Revelation 21:7"
+  ],
+  "keyVerse": "He that overcometh shall inherit all things; and I will be his God, and he shall be my son. — Revelation 21:7",
+  "summary": "Daily choices shape spiritual growth. Allocate your time, respond to events, and see how your decisions affect faith, compassion, readiness, discernment, and perseverance across a simulated week.",
+  "teacherNotes": [
+    "This simulation illustrates how repeated daily choices shape long-term spiritual character.",
+    "Use the debrief prompts to facilitate group discussion about priorities and faithfulness.",
+    "Compare-run mode lets students see how different priorities produce different outcomes.",
+    "Emphasise that the goal is reflection, not a high score — growth is the aim."
+  ],
+  "attributes": [
+    { "id": "faith", "label": "Faith", "start": 5, "min": 0, "max": 10 },
+    { "id": "compassion", "label": "Compassion", "start": 5, "min": 0, "max": 10 },
+    { "id": "readiness", "label": "Readiness", "start": 5, "min": 0, "max": 10 },
+    { "id": "discernment", "label": "Discernment", "start": 5, "min": 0, "max": 10 },
+    { "id": "perseverance", "label": "Perseverance", "start": 5, "min": 0, "max": 10 }
+  ],
+  "events": [
+    {
+      "id": "morning-devotion",
+      "day": 1,
+      "title": "Morning Devotion",
+      "promptText": "Your alarm goes off early. You have time for prayer and Bible reading, or you could sleep in and start the day rushed.",
+      "verseRefs": ["Psalm 5:3", "Mark 1:35"],
+      "options": [
+        {
+          "id": "pray-early",
+          "label": "Rise early for prayer and study",
+          "attributeEffects": { "faith": 2, "readiness": 1 },
+          "resultText": "Starting the day in God's Word strengthened your faith and prepared you for what lay ahead."
+        },
+        {
+          "id": "sleep-in",
+          "label": "Sleep in and rush out",
+          "attributeEffects": { "faith": -1, "readiness": -1 },
+          "resultText": "The day began without spiritual grounding, and you felt unprepared for its challenges."
+        }
+      ]
+    },
+    {
+      "id": "neighbor-need",
+      "day": 2,
+      "title": "A Neighbor Needs Help",
+      "promptText": "You had planned a quiet evening, but a neighbor calls needing practical help moving furniture.",
+      "verseRefs": ["Matthew 25:40", "James 2:15-18"],
+      "options": [
+        {
+          "id": "help-now",
+          "label": "Go help now",
+          "attributeEffects": { "compassion": 2, "readiness": 1 },
+          "resultText": "Service strengthened compassion and demonstrated readiness to act on faith."
+        },
+        {
+          "id": "delay",
+          "label": "Delay until later",
+          "attributeEffects": { "compassion": -1 },
+          "resultText": "The need was not met when it mattered most. Compassion faded with inaction."
+        },
+        {
+          "id": "send-money",
+          "label": "Send a small gift instead",
+          "attributeEffects": { "compassion": 1 },
+          "resultText": "The gesture helped, but personal presence would have meant more."
+        }
+      ]
+    },
+    {
+      "id": "workplace-gossip",
+      "day": 2,
+      "title": "Workplace Gossip",
+      "promptText": "Colleagues are spreading rumours about a coworker. They turn to you for your opinion.",
+      "verseRefs": ["Proverbs 11:13", "Ephesians 4:29"],
+      "options": [
+        {
+          "id": "redirect",
+          "label": "Redirect the conversation gracefully",
+          "attributeEffects": { "discernment": 2, "perseverance": 1 },
+          "resultText": "Choosing not to join in demonstrated discernment and strengthened your resolve to speak truth."
+        },
+        {
+          "id": "join-in",
+          "label": "Share what you've heard",
+          "attributeEffects": { "discernment": -2, "compassion": -1 },
+          "resultText": "Joining gossip undermined your witness and hurt someone who wasn't there to defend themselves."
+        }
+      ]
+    },
+    {
+      "id": "bible-study-invite",
+      "day": 3,
+      "title": "Bible Study Invitation",
+      "promptText": "A friend invites you to a midweek Bible study group. You already have plans to watch a series.",
+      "verseRefs": ["Hebrews 10:24-25", "Acts 2:42"],
+      "options": [
+        {
+          "id": "attend-study",
+          "label": "Attend the Bible study",
+          "attributeEffects": { "faith": 2, "perseverance": 1, "discernment": 1 },
+          "resultText": "Fellowship with believers deepened your understanding of Scripture and strengthened your perseverance."
+        },
+        {
+          "id": "stay-home",
+          "label": "Stay home to relax",
+          "attributeEffects": { "faith": -1 },
+          "resultText": "Rest is good, but you missed an opportunity for spiritual fellowship and growth."
+        }
+      ]
+    },
+    {
+      "id": "financial-temptation",
+      "day": 4,
+      "title": "Financial Stewardship",
+      "promptText": "You receive an unexpected bonus. A missionary fund is raising support, but a sale on luxury items is also tempting.",
+      "verseRefs": ["Malachi 3:10", "1 Timothy 6:17-19"],
+      "options": [
+        {
+          "id": "give-generously",
+          "label": "Give generously to the mission",
+          "attributeEffects": { "faith": 1, "compassion": 2 },
+          "resultText": "Generosity expressed faith in God's provision and fueled compassion for those in need."
+        },
+        {
+          "id": "split-it",
+          "label": "Split between giving and personal use",
+          "attributeEffects": { "compassion": 1 },
+          "resultText": "A balanced approach — some need was met, though more could have been given."
+        },
+        {
+          "id": "spend-on-self",
+          "label": "Spend it all on yourself",
+          "attributeEffects": { "compassion": -1, "faith": -1 },
+          "resultText": "Self-indulgence left no room for generosity and weakened spiritual sensitivity."
+        }
+      ]
+    },
+    {
+      "id": "forgiveness-challenge",
+      "day": 5,
+      "title": "A Friend's Betrayal",
+      "promptText": "A close friend shared something you told them in confidence. They apologise, but you feel hurt.",
+      "verseRefs": ["Colossians 3:13", "Matthew 6:14-15"],
+      "options": [
+        {
+          "id": "forgive-now",
+          "label": "Forgive and reconcile",
+          "attributeEffects": { "perseverance": 2, "compassion": 1, "faith": 1 },
+          "resultText": "Choosing forgiveness freed you from bitterness and modeled Christ's grace."
+        },
+        {
+          "id": "hold-grudge",
+          "label": "Distance yourself and hold a grudge",
+          "attributeEffects": { "perseverance": -2, "compassion": -1 },
+          "resultText": "Bitterness took root and eroded both perseverance and compassion."
+        }
+      ]
+    },
+    {
+      "id": "witness-opportunity",
+      "day": 6,
+      "title": "An Opportunity to Witness",
+      "promptText": "A coworker asks about your faith after noticing your peace during a stressful week. How do you respond?",
+      "verseRefs": ["1 Peter 3:15", "Revelation 12:11"],
+      "options": [
+        {
+          "id": "share-boldly",
+          "label": "Share your testimony with gentleness",
+          "attributeEffects": { "faith": 2, "readiness": 2, "perseverance": 1 },
+          "resultText": "Speaking about God's work in your life strengthened your faith and readiness to give an answer."
+        },
+        {
+          "id": "deflect",
+          "label": "Deflect the conversation",
+          "attributeEffects": { "readiness": -1 },
+          "resultText": "A missed opportunity to testify. Readiness weakened without practice."
+        }
+      ]
+    },
+    {
+      "id": "sabbath-rest",
+      "day": 7,
+      "title": "Sabbath Rest or Busyness",
+      "promptText": "Sunday arrives. You can set aside the day for worship and rest, or catch up on errands and work.",
+      "verseRefs": ["Exodus 20:8", "Isaiah 58:13-14"],
+      "options": [
+        {
+          "id": "worship-rest",
+          "label": "Attend worship and rest in God",
+          "attributeEffects": { "faith": 2, "readiness": 1, "perseverance": 1 },
+          "resultText": "Honouring the Lord's Day renewed your spirit and deepened your faith and readiness."
+        },
+        {
+          "id": "catch-up",
+          "label": "Catch up on errands",
+          "attributeEffects": { "perseverance": -1, "faith": -1 },
+          "resultText": "Productivity came at the cost of spiritual renewal. Fatigue eroded perseverance."
+        }
+      ]
+    }
+  ],
+  "debriefPrompts": [
+    "Which priorities shaped your week most strongly?",
+    "Where did comfort compete with obedience?",
+    "What would you change in a second run?",
+    "How did the unexpected events affect your spiritual focus?",
+    "Which attribute was hardest to maintain, and why?"
+  ],
+  "scoring": {
+    "mode": "mastery",
+    "maxScore": 100,
+    "hintPenalty": 0,
+    "timeBonus": false
+  }
+}

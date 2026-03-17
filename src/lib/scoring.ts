@@ -312,3 +312,58 @@ export function aggregateCategoryMastery(
   }
   return result;
 }
+
+/* ------------------------------------------------------------------ */
+/*  Spiritual Growth Simulator scoring logic                            */
+/* ------------------------------------------------------------------ */
+
+/**
+ * Compute the total mastery score for the spiritual growth simulator.
+ * Score is based on total positive attribute changes across all events.
+ */
+export function computeGrowthSimScore(
+  attributeSnapshots: Record<string, number>[],
+  startValues: Record<string, number>,
+  maxScore: number
+): number {
+  if (attributeSnapshots.length === 0) return 0;
+  const final = attributeSnapshots.at(-1)!;
+  let totalGrowth = 0;
+  let totalRange = 0;
+  for (const [key, startVal] of Object.entries(startValues)) {
+    const endVal = final[key] ?? startVal;
+    totalGrowth += endVal - startVal;
+    totalRange += 10; // each attribute has a theoretical +/- range
+  }
+  if (totalRange === 0) return 0;
+  const normalized = (totalGrowth + totalRange) / (2 * totalRange);
+  return Math.max(0, Math.min(maxScore, Math.round(normalized * maxScore)));
+}
+
+/**
+ * Produce a mastery label for the spiritual growth simulator.
+ */
+export function computeGrowthSimMastery(
+  score: number,
+  maxScore: number
+): "exemplary" | "growing" | "beginning" {
+  if (maxScore <= 0) return "beginning";
+  const pct = score / maxScore;
+  if (pct >= 0.75) return "exemplary";
+  if (pct >= 0.45) return "growing";
+  return "beginning";
+}
+
+/**
+ * Interpret an individual attribute value into a qualitative label.
+ */
+export function interpretAttributeLevel(
+  value: number,
+  max: number
+): "strong" | "steady" | "needs-attention" {
+  if (max <= 0) return "needs-attention";
+  const pct = value / max;
+  if (pct >= 0.7) return "strong";
+  if (pct >= 0.4) return "steady";
+  return "needs-attention";
+}
